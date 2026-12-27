@@ -1,0 +1,202 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+
+:root {
+    --clr-primary: #1E3A8A;           /* Deep Blue - Main Accent */
+    --clr-danger: #EF4444;            /* Soft Red - For errors/failures */
+    --clr-success: #10B981;           /* Emerald Green - For pass/success */
+    --clr-white: #FFFFFF;             /* Pure White */
+    --clr-info-dark: #475569;         /* Slate Gray - For subtle texts */
+    --clr-info-light: #E2E8F0;        /* Light Gray - Soft backgrounds */
+    --clr-dark: #1E293B;              /* Dark Navy - For text/icons */
+    --clr-warning: #F59E0B;           /* Amber/Warning color */
+    --clr-light: rgba(100, 116, 139, 0.18); /* Very soft background tint */
+    --clr-primary-variant: #0F172A;   /* Darker Blue Variant */
+    --clr-dark-variant: #334155;      /* Soft Dark Gray */
+    --clr-color-background: #F8FAFC;  /* Ultra Light Background */
+
+
+--card-border-radius: 2rem;
+--border-radius-1: 0.4rem;
+--border-radius-2: 0.8rem;
+--border-radius-3: 1.2rem;
+
+--card-padding: 1.8rem;
+--padding-1: 1.2rem;
+--box-shadow: 0 2rem 3rem var(--clr-light);
+}
+
+.dark-theme-variables {
+--clr-color-background: #0F172A;   /* Deep Dark Navy Background */
+--clr-white: #1E293B;              /* Darker container/cards */
+--clr-light: rgba(255, 255, 255, 0.05); /* Subtle soft background tint */
+--clr-dark: #E2E8F0;               /* Light text on dark background */
+--clr-dark-variant: #CBD5E1;       /* Softer light gray text/details */
+--box-shadow: 0 2rem 3rem rgba(0, 0, 0, 0.4); /* Subtle dark shadows */
+}
+
+body{
+    font-family: 'Poppins', 'sans-serif';
+    width: 100vw;
+    height: 100vh;
+    font-size: 0.88rem;
+    user-select: none;
+    overflow-x: hidden;
+    background: var(--clr-color-background);
+}
+
+.form-heading {
+    text-align: center;
+    font-size: 2rem;
+    color: var(--clr-primary);
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+
+/* Top Right Button start */
+.products-header {
+    position: relative;
+    height: 0; /* So it doesn't take unnecessary space */
+}
+
+
+.addProductBtn {
+    position: absolute;
+    top: -40px; /* Adjust to your design */
+    right: 20px;
+    background-color: var(--clr-primary);
+    color: var(--clr-white);
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.addProductBtn:hover {
+    background-color: var(--clr-primary-variant);
+}
+
+
+
+/* Top Right Button end */
+
+
+/* Form Card Styling */
+
+
+form {
+    background-color: var(--clr-white);
+    padding: 1.5rem;
+    border-radius: var(--border-radius-3);
+    box-shadow: var(--box-shadow);
+    max-width: 350px;
+    margin: 2rem auto;
+    display: flex;
+    flex-direction: column;
+}
+
+form label {
+    color: var(--clr-dark);
+    font-size: 0.9rem;
+    font-weight: 500;
+    margin-bottom: 0.4rem;
+}
+
+form input,
+form select {
+    padding: 0.6rem 0.8rem;
+    border: 1px solid var(--clr-info-light);
+    border-radius: var(--border-radius-2);
+    background-color: var(--clr-color-background);
+    color: var(--clr-dark);
+    font-size: 0.9rem;
+    outline: none;
+    transition: border-color 0.3s ease;
+    margin-bottom: 1rem;
+}
+
+form input:focus,
+form select:focus {
+    border-color: var(--clr-primary);
+}
+
+form button {
+    padding: 0.7rem 1rem;
+    background-color: var(--clr-primary);
+    color: var(--clr-white);
+    border: none;
+    border-radius: var(--border-radius-2);
+    cursor: pointer;
+    font-size: 0.95rem;
+    font-weight: 600;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 0.3rem 0.5rem rgba(0, 0, 0, 0.1);
+}
+
+form button:hover {
+    background-color: var(--clr-primary-variant);
+    transform: translateY(-1px);
+}
+
+
+/* Simple Search Styles */
+.simple-search {
+    padding: 20px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.search-box input {
+    flex: 1;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.search-box button {
+    padding: 0 20px;
+    background: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.search-box button:hover {
+    background: #45a049;
+}
+
+.view-btn {
+    color: #2196F3;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.no-results {
+    padding: 20px;
+    text-align: center;
+    background: #fff8e1;
+    border-radius: 5px;
+    color: #ff6d00;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}

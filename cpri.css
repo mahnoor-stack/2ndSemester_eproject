@@ -1,0 +1,57 @@
+.back-btn {
+    display: inline-block;
+    background-color: var(--clr-primary);
+    color: var(--clr-white);
+    padding: 8px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 0.9rem;
+    margin: 0 0 1rem 1rem;
+    transition: background-color 0.3s ease;
+    cursor: pointer;
+}
+
+.back-btn:hover {
+    background-color: var(--clr-primary-variant);
+}
+
+.form-heading {
+    text-align: center;
+    font-size: 2rem;
+    color: var(--clr-primary);
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.cpri-topbar {
+    display: flex;
+    justify-content: flex-end;
+    padding: 20px;
+    /* background-color: var(--clr-white); */
+}
+
+.logout-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    color: #fff;
+    background-color: var(--clr-primary);
+    padding: 10px 16px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.logout-btn:hover {
+    background-color: var(--clr-primary-variant);
+}
+
+.logout-btn i {
+    font-size: 18px;
+}
+
+
+
